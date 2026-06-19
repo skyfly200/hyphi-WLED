@@ -4,6 +4,9 @@
 }
 
 :root {
+	/* Hyphi brand */
+	--c-brand: #760078;
+	--c-brand-2: #b03cbd;
 	--c-1: #111;
 	--c-f: #fff;
 	--c-2: #222;
@@ -18,7 +21,7 @@
 	--c-d: #ddd;
 	--c-r: #c32;
 	--c-g: #2c1;
-	--c-l: #48a;
+	--c-l: var(--c-brand-2);
 	--c-y: #a90;
 	--t-b: .5;
 	--c-o: rgba(34, 34, 34, .9);
@@ -655,7 +658,7 @@ button {
 #heart {
 	transition: color .9s;
 	font-size: 16px;
-	color: #f00;
+	color: var(--c-brand-2);
 }
 
 img {

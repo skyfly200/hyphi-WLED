@@ -20,7 +20,7 @@ h4 {
   margin: 0;
 }
 a, a:hover {
-  color: #28f;
+  color: #b03cbd;
   text-decoration: none;
 }
 .sec {
@@ -53,8 +53,8 @@ button.sml {
   margin: 0 0 0 10px;
 }
 button:hover, .btn:hover{
-  background:#555;
-  border-color:#555;
+  background:#760078;
+  border-color:#760078;
 }
 
 #scan {
